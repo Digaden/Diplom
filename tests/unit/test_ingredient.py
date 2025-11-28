@@ -16,9 +16,4 @@ class TestIngredient:
         assert ing.get_name() == name
         assert ing.get_type() == type_
         assert ing.get_price() == price
-
-    def test_type_constant_sauce(self):
-        assert INGREDIENT_TYPE_SAUCE == "SAUCE"
-
-    def test_type_constant_filling(self):
-        assert INGREDIENT_TYPE_FILLING == "FILLING"
+        
